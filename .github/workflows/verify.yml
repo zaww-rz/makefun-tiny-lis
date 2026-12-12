@@ -8,3 +8,4 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: mkdir -p /tmp/in /tmp/out && printf '1\n5\n3 1 2 1 8\n' > /tmp/in/a.in && sed 's|/input|/tmp/in|;s|/output|/tmp/out|' main.py > /tmp/run.py && python3 /tmp/run.py && grep -qx 3 /tmp/out/a.out
+# smoke test only; full tests kept out of repo for golf size
